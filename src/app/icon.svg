@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="22" fill="#0C1713"/>
+  <rect x="8" y="8" width="112" height="112" rx="16" fill="none" stroke="#C6A36A" stroke-width="3"/>
+  <text x="64" y="75" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="44" fill="#C6A36A">NS</text>
+  <line x1="34" y1="88" x2="94" y2="88" stroke="#E9D8B5" stroke-width="2" opacity="0.7"/>
+</svg>

@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-playfair: Georgia, "Times New Roman", serif;
+    --font-inter: Arial, "Helvetica Neue", sans-serif;
+    --font-noto-devanagari: "Noto Sans Devanagari", "Nirmala UI", sans-serif;
+    --background: 156 30% 5%;
+    --foreground: 45 35% 93%;
+    --card: 154 26% 8%;
+    --card-foreground: 45 35% 93%;
+    --popover: 154 26% 9%;
+    --popover-foreground: 45 35% 93%;
+    --primary: 38 46% 60%;
+    --primary-foreground: 153 30% 7%;
+    --secondary: 155 20% 13%;
+    --secondary-foreground: 45 35% 93%;
+    --muted: 153 15% 13%;
+    --muted-foreground: 150 8% 67%;
+    --accent: 40 48% 81%;
+    --accent-foreground: 153 30% 7%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 150 15% 22%;
+    --input: 150 16% 18%;
+    --ring: 38 46% 60%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-luxury-black text-warm-white font-sans antialiased selection:bg-gold/30 selection:text-gold-100;
+    background-image: radial-gradient(
+      ellipse at 50% -20%,
+      rgba(198, 163, 106, 0.08),
+      transparent 55%
+    );
+    background-attachment: fixed;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    @apply tracking-tight;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    @apply outline-none ring-2 ring-gold/75 ring-offset-2 ring-offset-obsidian;
+  }
+}
+
+@layer utilities {
+  .text-gold-gradient {
+    @apply bg-gradient-to-r from-champagne via-gold to-gold-500 bg-clip-text text-transparent;
+  }
+
+  .gold-divider {
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(198, 163, 106, 0.52) 50%,
+      transparent 100%
+    );
+  }
+
+  .luxury-surface {
+    @apply rounded-xl border border-charcoal-border bg-gradient-to-br from-charcoal via-charcoal to-obsidian shadow-luxury-card;
+  }
+
+  .luxury-input {
+    @apply bg-obsidian border border-charcoal-border text-warm-white placeholder:text-soft-gray/60 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-gold focus-visible:border-gold;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
