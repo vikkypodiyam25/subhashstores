@@ -1,7 +1,7 @@
 # New Subhash General Stores — Project Status
 
 **Client:** New Subhash General Stores (Owner: Deepak Jain)  
-**Developed By:** Swaraj Creation  
+**Developed By:** Mirror Infotech Team
 **Location:** High School Road, Infront of Hata Ground, Jagdalpur, District Bastar, Chhattisgarh, India - 494001  
 **Tagline:** Best Quality with Reasonable Rate  
 **Brand Identity:** Luxury Black & Gold

@@ -98,7 +98,7 @@ export const DEFAULT_STORE_SETTINGS: StoreSettingsDTO = {
   seoDescription:
     "Best Quality with Reasonable Rate. Shop Artificial Jewellery, Glass Bangles, Branded Cosmetics, Beauty Parlour Products & Vardhman Wool at New Subhash General Stores, High School Road, Jagdalpur, Bastar.",
   ogImageUrl: "/images/banners/hero-main.jpg",
-  developedBy: "Swaraj Creation",
+  developedBy: "Mirror Infotech Team",
 };
 
 export async function getStoreSettings(): Promise<StoreSettingsDTO> {

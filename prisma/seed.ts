@@ -71,7 +71,7 @@ async function seedStoreSettings() {
       seoDescription:
         "Best Quality with Reasonable Rate. Explore Artificial Jewellery, Glass Bangles, Branded Cosmetics, Beauty Parlour Products & Vardhman Wool at New Subhash General Stores, Jagdalpur, Bastar.",
       ogImageUrl: "/images/banners/hero-main.jpg",
-      developedBy: "Swaraj Creation",
+      developedBy: "Mirror Infotech Team",
     },
   });
   console.log("✓ Store settings initialized");

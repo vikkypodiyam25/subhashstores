@@ -3,7 +3,7 @@
 > **Best Quality with Reasonable Rate**  
 > High School Road, Infront of Hata Ground, Jagdalpur, District Bastar, Chhattisgarh, India - 494001  
 > **Proprietor:** Deepak Jain | **Mobile / WhatsApp:** +91 9009446633 | **Email:** deepakjain4001@gmail.com | **Instagram:** [@jain_deepak](https://www.instagram.com/jain_deepak/)  
-> **Designed & Developed by:** Swaraj Creation
+> **Designed & Developed by:** Mirror Infotech Team
 
 ---
 

@@ -608,7 +608,7 @@ model StoreSettings {
   seoTitle              String   @default("New Subhash General Stores | Artificial Jewellery, Bangles & Cosmetics — Jagdalpur")
   seoDescription        String   @default("Best Quality with Reasonable Rate. Artificial Jewellery, Glass Bangles, Branded Cosmetics, Beauty Parlour Products & Vardhman Wool in Jagdalpur, Bastar.")
   ogImageUrl            String?
-  developedBy           String   @default("Swaraj Creation")
+  developedBy           String   @default("Mirror Infotech Team")
   updatedAt             DateTime @updatedAt
 }
 
